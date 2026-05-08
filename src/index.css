@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.font-khmer {
+  font-family: "Khmer OS Battambang", "Noto Sans Khmer", sans-serif;
+}
